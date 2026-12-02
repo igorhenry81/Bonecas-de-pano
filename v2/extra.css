@@ -1,0 +1,37 @@
+/* Ajustes da versão BR (planos, popup, moldes) em cima do app.css da v2 */
+.offer .section-title p{color:#e7d6df}
+.plans-grid{display:grid;grid-template-columns:repeat(2,minmax(0,480px));justify-content:center;align-items:start;gap:34px;width:100%;margin-top:14px}
+.plans-grid .plan-card{width:100%}
+.plan-card--basic{border-color:#d9c4cd;box-shadow:0 18px 50px #00000040}
+.plan-badge--basic{background:#5b3a4e;box-shadow:none}
+.plan-card li.off{color:#a3929b;font-weight:600;text-decoration:line-through}
+.plan-card li.off svg{color:#c06a6a;stroke-width:2.5}
+.plan-card--basic .price strong{color:var(--ink)}
+.btn--outline{border:2px solid var(--green);background:#fff;color:var(--green-dark);box-shadow:0 5px 0 #b7dcc6,0 12px 24px #0e9f5522;font-family:var(--font-body);cursor:pointer}
+.btn--outline:hover{background:#eefaf3}
+button.btn{font-family:var(--font-body);cursor:pointer;border:0}
+button.btn.btn--outline{border:2px solid var(--green)}
+.moldes-title{margin-top:24px}
+.molde-card img{aspect-ratio:447/632}
+.so-celular{display:none}
+@media(max-width:800px){
+  .plans-grid{grid-template-columns:minmax(0,480px);gap:48px}
+  .so-celular{display:block}
+}
+
+/* Popup do Básico */
+.modal{position:fixed;inset:0;background:rgba(30,10,24,.62);display:none;align-items:center;justify-content:center;z-index:70;padding:16px;font-family:var(--font-body)}
+.modal.on{display:flex}
+.caixa{background:#fff;border-radius:22px;max-width:420px;width:100%;padding:28px 22px;text-align:center;position:relative;color:var(--text);animation:sobe .25s ease}
+@keyframes sobe{from{transform:translateY(20px);opacity:0}}
+.caixa .x{position:absolute;top:8px;right:14px;background:none;border:0;font-size:1.7rem;color:#aaa;cursor:pointer}
+.caixa .alerta{background:#fff3e0;color:#b4610a;font-weight:800;font-size:.78rem;border-radius:99px;display:inline-block;padding:6px 14px;margin-bottom:10px}
+.caixa h3{margin:0 0 8px;color:var(--ink);font:800 26px/1.1 var(--font-title)}
+.caixa .aviso{color:var(--muted);font-size:.9rem}
+.caixa .tempo{font:800 2rem/1.2 var(--font-title);color:#c0306a;margin:4px 0 14px}
+.caixa ul{list-style:none;text-align:left;background:#fdf1f3;border-radius:14px;padding:14px 18px;margin:0 0 16px;display:grid;gap:6px;font-weight:700;font-size:.95rem}
+.caixa .preco2{margin:8px 0 14px;color:var(--muted)}
+.caixa .preco2 b{font:800 2.3rem/1.1 var(--font-title);color:var(--green-dark);display:block}
+.caixa .btn{max-width:none;white-space:normal}
+.caixa .ou{color:var(--muted);font-size:.85rem;margin:12px 0}
+.caixa a.cont{color:var(--muted);font-size:.92rem;font-weight:700}
