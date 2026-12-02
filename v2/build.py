@@ -74,6 +74,7 @@ faq = [('Como funciona o curso?','É 100% online, com videoaulas que você assis
        ('Quais as formas de pagamento?','Cartão de crédito e PIX. Com PIX, o acesso é liberado em poucos minutos.'),
        ('Tem garantia?','Sim. Você pode pedir o reembolso de 100% em até 30 dias após a compra.')]
 
+levar=[('Curso Bonecas de Pano','129,00'),('Acesso vitalício','27,00'),('Suporte VIP no WhatsApp','27,00'),('Grupo VIP','15,00'),('Atualizações de novas aulas','27,00'),('Mini curso de Amigurumis','27,00'),('100 moldes exclusivos','17,00'),('Planner','15,00'),('Aula + molde Vovô Gnomo','15,00'),('Lista de fornecedores de materiais','00,00')]
 amis=[('amigurumi-1.webp','Amigurumi'),('amigurumi-2.webp','Amigurumi'),('amigurumi-3.webp','Amigurumi'),('amigurumi-4.webp','Amigurumi')]
 def grid(items):
     return ''.join(f'<figure><img alt="{a}" loading="lazy" width="400" height="400" src="/img/{f}"></figure>' for f,a in items)
@@ -130,6 +131,11 @@ html = f'''<!doctype html>
   <div class="dolls-grid">{grid(dolls[4:])}</div>
   <p class="gallery-cap gallery-cap--bonus">Fazendo sua inscrição no curso Bonecas de Pano, você receberá como bônus um mini curso de Amigurumis exclusivos.</p>
   <div class="dolls-grid dolls-grid--tall">{grid(amis)}</div>
+  <div class="levar-box">
+    <h2 class="levar-title">Você vai levar:</h2>
+    <div class="levar">{''.join(f'<div class="levar-item"><span>{ic("check",16)}{n}</span><s>R$ {v}</s></div>' for n,v in levar)}</div>
+    <div class="levar-total"><div>Valor total aproximado:</div><s>R$ 299,00</s></div>
+  </div>
   <header class="section-title moldes-title"><h2>Moldes prontos para você imprimir</h2><p class="so-celular">← Arraste para o lado para ver mais →</p></header>
   <div class="rail-stage molde-rail">
     <button type="button" class="rail-arrow rail-arrow--left" aria-label="Ver moldes anteriores">{ic("left",22)}</button>
@@ -153,11 +159,6 @@ html = f'''<!doctype html>
 <section class="section audiences"><div class="content content--1040 section-flow">
   <header class="section-title"><h2>Este curso é para você se...</h2></header>
   <div class="audience-grid">{''.join(f'<article><span>{ic("check")}</span><div><h3>{h}</h3><p>{p}</p></div></article>' for h,p in aud)}</div>
-</div></section>
-
-<section class="section section--tint bonuses"><div class="content content--980 section-flow">
-  <header class="bonus-intro"><p>INCLUSOS NO PLANO VITALÍCIO</p><h2>BÔNUS ESPECIAIS</h2><span>{ic("gift",18)}3 BÔNUS EM DESTAQUE</span></header>
-  <div class="bonus-grid bonus-grid--3">{''.join(f'<article class="bonus-card"><div class="bonus-card-top"><p class="bonus-num">BÔNUS 0{n+1}</p><div class="bonus-art"><img alt="{t}" loading="lazy" src="{img}"></div></div><div class="bonus-card-body"><h3>{t}</h3><p>{d}</p><div class="bonus-gain">{ic("check",16)}<span>{g}</span></div><div class="bonus-price"><strong>INCLUSO</strong></div></div></article>' for n,(t,d,g,img) in enumerate(bonus))}</div>
 </div></section>
 
 <section class="section offer" id="oferta"><div class="content content--1120 section-flow">

@@ -43,3 +43,16 @@ button.btn.btn--outline{border:2px solid var(--green)}
 .gallery-cap--bonus{margin-top:22px;font-size:20px}
 .dolls-grid--tall img{aspect-ratio:4/5}
 @media(max-width:560px){.gallery-cap{font-size:16px}.gallery-cap--bonus{font-size:17px}}
+
+/* Você vai levar */
+.levar-box{width:100%;max-width:620px;margin:26px auto 0}
+.levar-title{margin:0 0 16px;color:var(--ink);font:800 clamp(28px,4vw,36px)/1.1 var(--font-title);text-align:center;text-transform:uppercase}
+.levar{display:grid;gap:11px}
+.levar-item{display:flex;justify-content:space-between;align-items:center;gap:14px;background:#fff;border:2px dashed #e0457b;border-radius:12px;padding:13px 20px;color:var(--ink);font-size:15px;font-weight:600}
+.levar-item span{display:flex;align-items:center;gap:9px}
+.levar-item svg{flex:none;width:20px;height:20px;padding:3px;border-radius:50%;background:#e0457b;color:#fff;stroke-width:3.5}
+.levar-item s{color:#e03a3a;font-weight:800;white-space:nowrap;text-decoration-thickness:2px}
+.levar-total{text-align:center;margin-top:20px}
+.levar-total div{color:var(--ink);font:800 26px/1.1 var(--font-title);text-transform:uppercase}
+.levar-total s{display:block;margin-top:4px;color:#e03a3a;font:800 40px/1.1 var(--font-title);text-decoration-thickness:3px}
+@media(max-width:560px){.levar-item{padding:11px 13px;font-size:13.5px}.levar-total div{font-size:22px}.levar-total s{font-size:34px}}
