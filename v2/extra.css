@@ -59,20 +59,14 @@ button.btn.btn--outline{border:2px solid var(--green)}
 
 
 /* Ajustes finos dos planos */
-.plans-grid{align-items:stretch}
-.plans-grid .plan-card{display:flex;flex-direction:column}
-.plans-grid .plan-card>ul{flex:1;align-content:start}
 .plans-grid .plan-card h3{margin-top:14px}
 .plan-card li{align-items:center}
 .plan-card li span{line-height:1.35}
 .plan-card li.off{color:#ab9ca5;font-weight:500;text-decoration:none}
 .plan-card li.off span{text-decoration:line-through;text-decoration-color:rgba(171,156,165,.6);text-decoration-thickness:1px}
 .plan-card li.off svg{color:#d3a3a3;stroke-width:2.5}
-.plan-card--basic .plan-mockup-mini{display:grid;place-items:center;margin:18px 0 6px}
-.plan-card .plan-mockup{max-width:340px;margin:6px auto 4px}
 .plan-card .price{margin:22px 0 18px}
 .plan-card .price strong{font-size:56px}
 .plan-card .btn{max-width:none;width:100%;white-space:normal;text-align:center}
-.plan-card--basic .btn{margin-top:auto}
 .plan-card .payment-trust{margin-top:14px}
 @media(max-width:800px){.plan-card .price strong{font-size:50px}}
