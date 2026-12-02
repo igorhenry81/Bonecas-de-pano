@@ -281,6 +281,9 @@ document.addEventListener('keydown',function(e){{if(e.key==='Escape')fechar()}})
 </html>
 '''
 
-out = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'index.html')
-open(out, 'w', encoding='utf-8').write(html)
+base = os.path.dirname(os.path.abspath(__file__))
+open(os.path.join(base, 'index.html'), 'w', encoding='utf-8').write(html)
+# Página principal do domínio: mesma página, sem o noindex
+principal = html.replace('    <meta name="robots" content="noindex" />\n', '')
+open(os.path.join(base, '..', 'index.html'), 'w', encoding='utf-8').write(principal)
 print('ok', len(html))
