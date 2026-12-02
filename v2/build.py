@@ -163,24 +163,38 @@ html = f'''<!doctype html>
 
 <section class="section offer" id="oferta"><div class="content content--1120 section-flow">
   <header class="section-title"><h2>Escolha seu plano</h2><p>Pagamento único. Acesso liberado no seu e-mail logo após a compra.</p></header>
-  <div class="plans-grid">
-    <article class="plan-card plan-card--basic">
-      <p class="plan-badge plan-badge--basic">PLANO BÁSICO</p>
-      <h3>Para começar</h3>
-      <ul>{''.join(f'<li>{ic("check",18)}<span>{t}</span></li>' for t in basic_on)}{''.join(f'<li class="off">{ic("x",18)}<span>{t}</span></li>' for t in basic_off)}</ul>
-      <div class="price"><small>Acesso por 1 ano</small><strong>R$ 10</strong><span>Pagamento único</span></div>
-      <button type="button" class="btn btn--outline" id="btnBasico">QUERO O PLANO BÁSICO{ARROW}</button>
+  <div class="pc-grid">
+    <article class="pc pc--basic">
+      <header class="pc-head">
+        <p class="pc-tag">Plano Básico</p>
+        <h3>Para conhecer o método</h3>
+        <p class="pc-desc">O essencial para fazer sua primeira boneca.</p>
+      </header>
+      <div class="pc-price"><span class="pc-cur">R$</span><span class="pc-val">10</span></div>
+      <p class="pc-note">Pagamento único · acesso por 1 ano</p>
+      <button type="button" class="pc-btn pc-btn--ghost" id="btnBasico">Quero o Plano Básico</button>
+      <div class="pc-sep"></div>
+      <p class="pc-list-title">O que está incluso</p>
+      <ul class="pc-list">{''.join(f'<li>{ic("check",16)}<span>{t}</span></li>' for t in basic_on)}{''.join(f'<li class="no">{ic("x",16)}<span>{t}</span></li>' for t in basic_off)}</ul>
     </article>
-    <article class="plan-card">
-      <p class="plan-badge">OFERTA ESPECIAL</p>
-      <h3>Plano Vitalício</h3>
-      <div class="plan-mockup">{composition(compact=True)}</div>
-      <ul>{''.join(f'<li>{ic("check",18)}<span>{t}</span>{f"<s>{p}</s>" if p else ""}</li>' for t,p in vital_items)}</ul>
-      <div class="price"><small>De <s>R$ 299</s> por</small><strong>R$ 37</strong><span>Pagamento único · acesso vitalício</span></div>
-      <a class="btn" href="{CK_COMPLETO}">QUERO O PLANO VITALÍCIO{ARROW}</a>
-      <div class="payment-trust"><span>{ic("shield",16)}Garantia de 30 dias</span><span>{ic("zap",16)}Acesso imediato</span><span>{ic("card",16)}Cartão ou PIX</span></div>
+    <article class="pc pc--pro">
+      <p class="pc-ribbon">⭐ Mais escolhido</p>
+      <header class="pc-head">
+        <p class="pc-tag">Plano Vitalício</p>
+        <h3>Curso completo + todos os bônus</h3>
+        <p class="pc-desc">Tudo o que você precisa para criar e vender suas bonecas.</p>
+      </header>
+      <p class="pc-from">De <s>R$ 299</s> por</p>
+      <div class="pc-price"><span class="pc-cur">R$</span><span class="pc-val">37</span></div>
+      <p class="pc-note">Pagamento único · <b>acesso vitalício</b></p>
+      <p class="pc-save">Você economiza R$ 262</p>
+      <a class="pc-btn" href="{CK_COMPLETO}">Quero o Plano Vitalício{ARROW}</a>
+      <div class="pc-sep"></div>
+      <p class="pc-list-title">O que está incluso</p>
+      <ul class="pc-list">{''.join(f'<li>{ic("check",16)}<span>{t}</span>{f"<s>{p}</s>" if p else ""}</li>' for t,p in vital_items)}</ul>
     </article>
   </div>
+  <div class="pc-trust"><span>{ic("shield",18)}Garantia de 30 dias</span><span>{ic("zap",18)}Acesso imediato no e-mail</span><span>{ic("card",18)}Cartão de crédito ou PIX</span></div>
 </div></section>
 
 <section class="section section--tint testimonials"><div class="content content--1180 section-flow">
