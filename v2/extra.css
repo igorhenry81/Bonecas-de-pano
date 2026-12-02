@@ -35,3 +35,11 @@ button.btn.btn--outline{border:2px solid var(--green)}
 .caixa .btn{max-width:none;white-space:normal}
 .caixa .ou{color:var(--muted);font-size:.85rem;margin:12px 0}
 .caixa a.cont{color:var(--muted);font-size:.92rem;font-weight:700}
+
+/* Galeria no estilo da página BR */
+.gallery .section-flow{gap:22px}
+.gallery-cap{margin:10px 0 0;max-width:620px;color:var(--ink);font:700 19px/1.35 var(--font-body);text-align:center}
+.gallery-cap:first-child{margin-top:0}
+.gallery-cap--bonus{margin-top:22px;font-size:20px}
+.dolls-grid--tall img{aspect-ratio:4/5}
+@media(max-width:560px){.gallery-cap{font-size:16px}.gallery-cap--bonus{font-size:17px}}

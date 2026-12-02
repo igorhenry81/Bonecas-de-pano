@@ -74,6 +74,10 @@ faq = [('Como funciona o curso?','É 100% online, com videoaulas que você assis
        ('Quais as formas de pagamento?','Cartão de crédito e PIX. Com PIX, o acesso é liberado em poucos minutos.'),
        ('Tem garantia?','Sim. Você pode pedir o reembolso de 100% em até 30 dias após a compra.')]
 
+amis=[('amigurumi-1.webp','Amigurumi'),('amigurumi-2.webp','Amigurumi'),('amigurumi-3.webp','Amigurumi'),('amigurumi-4.webp','Amigurumi')]
+def grid(items):
+    return ''.join(f'<figure><img alt="{a}" loading="lazy" width="400" height="400" src="/img/{f}"></figure>' for f,a in items)
+
 def btn(text, href='#oferta'):
     return f'<a class="btn" href="{href}">{text}{ARROW}</a>'
 
@@ -120,8 +124,12 @@ html = f'''<!doctype html>
 </div></section>
 
 <section class="section section--tint gallery" id="previas"><div class="content content--1180 section-flow">
-  <header class="section-title"><h2>Veja o que você vai criar</h2><p>Bonecas, roupinhas e sapatinhos reais do curso.</p></header>
-  <div class="dolls-grid">{''.join(f'<figure><img alt="{a}" loading="lazy" width="400" height="400" src="/img/{f}"></figure>' for f,a in dolls)}</div>
+  <p class="gallery-cap">Acesso vitalício a mais de 70 videoaulas completas e detalhadas.</p>
+  <div class="dolls-grid">{grid(dolls[:4])}</div>
+  <p class="gallery-cap">roupinhas e sapatinhos...</p>
+  <div class="dolls-grid">{grid(dolls[4:])}</div>
+  <p class="gallery-cap gallery-cap--bonus">Fazendo sua inscrição no curso Bonecas de Pano, você receberá como bônus um mini curso de Amigurumis exclusivos.</p>
+  <div class="dolls-grid dolls-grid--tall">{grid(amis)}</div>
   <header class="section-title moldes-title"><h2>Moldes prontos para você imprimir</h2><p class="so-celular">← Arraste para o lado para ver mais →</p></header>
   <div class="rail-stage molde-rail">
     <button type="button" class="rail-arrow rail-arrow--left" aria-label="Ver moldes anteriores">{ic("left",22)}</button>
