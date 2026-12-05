@@ -38,9 +38,9 @@ def composition(compact=False, eager=False):
     prio = ' fetchpriority="high"' if eager else ''
     return f'''<div class="{cls}" aria-label="Fotos reais do Curso Bonecas de Pano"><img class="product-sheet product-sheet--left" alt="Boneca Eva do curso"{lazy} width="300" height="400" src="/v2/assets/hero-muneca-eva.webp"><img class="product-sheet product-sheet--right" alt="Boneca Charlotte do curso"{lazy} width="300" height="400" src="/v2/assets/hero-muneca-charlotte.webp"><img class="product-cover" alt="Mariana com as bonecas do curso"{lazy}{prio} width="1024" height="827" src="/img/hero.webp"><img class="phone-landscape" alt="Aula real do curso passando no celular"{lazy} width="754" height="474" src="/v2/assets/phone-clase.webp"><div class="quantity-seal"><strong>+70</strong><span>VIDEO<br>AULAS</span></div></div>'''
 
-hero_bullets = ['Comece do zero com um passo a passo visual para cada etapa do processo.',
-                'Tudo costurado à mão: você não precisa de máquina de costura.',
-                'Saiba sempre qual material usar e qual é o próximo passo.']
+hero_bullets = ['Do zero à boneca pronta, mesmo que você nunca tenha pegado numa agulha.',
+                'Sem máquina de costura: tudo à mão, com moldes prontos para imprimir.',
+                'Mais de 70 videoaulas mostrando cada ponto de perto. Não tem como se perder.']
 pains = [('box','Não sabe quais materiais usar'),('help','Nunca costurou'),('ruler','Os moldes confundem'),
          ('list','Não sabe por onde começar'),('spark','Falta um acabamento caprichado'),('clock','Quer aprender no seu ritmo')]
 dolls = [('boneca-1.webp','Boneca de pano'),('boneca-2.webp','Boneca de pano'),('boneca-3.webp','Boneca de pano'),('boneca-4.webp','Boneca de pano'),
@@ -109,12 +109,11 @@ html = f'''<!doctype html>
 <main>
 <section class="hero"><div class="content content--860 hero-flow">
   <p class="hero-pill"><span aria-hidden="true"></span>CURSO BONECAS DE PANO DA MARIANA</p>
-  <h1>Aprenda a criar bonecas de pano do zero e dê forma às suas próprias peças.</h1>
+  <h1>Pare de só admirar bonecas de pano. Comece a fazer as suas hoje.</h1>
   <div class="hero-media">{composition(eager=True)}</div>
-  <p class="hero-sub">Com mais de 70 videoaulas e moldes prontos para imprimir, você segue cada etapa, dos materiais até a boneca pronta, mesmo que nunca tenha costurado.</p>
   <ul class="hero-bullets">{''.join(f'<li>{ic("check")}<span>{b}</span></li>' for b in hero_bullets)}</ul>
-  {btn('QUERO VER AS BONECAS', '#previas')}
-  <div class="avatar-proof"><p>Mais de 70 videoaulas, moldes prontos e certificado.</p></div>
+  {btn('QUERO COMEÇAR AGORA')}
+  <div class="avatar-proof"><p>Acesso imediato · Garantia de 30 dias · A partir de R$ 10</p></div>
 </div></section>
 
 <section class="section pain"><div class="content content--880 section-flow">
@@ -147,12 +146,12 @@ html = f'''<!doctype html>
   <header class="section-title"><h2>Uma etapa clara para cada parte da sua boneca.</h2></header>
   <div class="mechanism-grid">{''.join(f'<article><span class="mechanism-icon">{ic(i,25)}</span><h3>{h}</h3><p>{p}</p></article>' for i,h,p in mech)}</div>
   <p class="mechanism-close">Você não precisa adivinhar a ordem. Abra a aula, separe o material e siga a etapa da vez.</p>
-  {btn('VER TUDO O QUE ESTÁ INCLUSO')}
+  {btn('QUERO COMEÇAR AGORA')}
 </div></section>
 
 <section class="section mid-pitch"><div class="content content--1040 mid-pitch-grid">
   <div class="mid-pitch-media mid-pitch-media--generated"><img alt="Aula do curso passando no celular" loading="lazy" width="754" height="474" src="/v2/assets/phone-clase.webp"></div>
-  <div class="mid-pitch-copy"><h2>Quantas vezes você deixou uma ideia de lado por não saber qual era o próximo passo?</h2><p>As aulas organizam o processo para você se concentrar em criar, da escolha do material ao acabamento final.</p>{btn('VER TUDO O QUE ESTÁ INCLUSO')}</div>
+  <div class="mid-pitch-copy"><h2>Quantas vezes você deixou uma ideia de lado por não saber qual era o próximo passo?</h2><p>As aulas organizam o processo para você se concentrar em criar, da escolha do material ao acabamento final.</p>{btn('QUERO COMEÇAR AGORA')}</div>
 </div></section>
 
 <section class="section audiences"><div class="content content--1040 section-flow">
@@ -206,7 +205,7 @@ html = f'''<!doctype html>
     <article><span>2</span>{ic("mail",22)}<h3>Receba seu acesso</h3><p>O login chega no seu e-mail logo após a confirmação.</p></article>
     <article><span>3</span>{ic("devices",22)}<h3>Comece a criar</h3><p>Assista pelo celular, tablet ou computador.</p></article>
   </div>
-  {btn('VER OS PLANOS')}
+  {btn('QUERO ACESSAR O CURSO')}
 </div></section>
 
 <section class="section faq"><div class="content content--780 section-flow">
@@ -217,7 +216,7 @@ html = f'''<!doctype html>
 <section class="closing"><div class="content content--780 closing-inner">
   <p>COMECE A CRIAR NO SEU RITMO</p>
   <h2>Dê vida às suas <em>próprias bonecas de pano.</em></h2>
-  {btn('VER OS PLANOS')}
+  {btn('QUERO ACESSAR O CURSO')}
   <small>Curso online · Garantia de 30 dias</small>
 </div></section>
 </main>
