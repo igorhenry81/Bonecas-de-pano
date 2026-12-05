@@ -70,3 +70,13 @@ button.btn.btn--outline{border:2px solid var(--green)}
 .plan-card .btn{max-width:none;width:100%;white-space:normal;text-align:center}
 .plan-card .payment-trust{margin-top:14px}
 @media(max-width:800px){.plan-card .price strong{font-size:50px}}
+
+/* Setas dos carrosséis: dois toques não dão mais zoom na tela */
+.rail-arrow,.rail,.btn,button,a{touch-action:manipulation}
+.rail-arrow{-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+
+/* Celular: bonecas, roupinhas e amigurumis com uma foto por linha */
+@media(max-width:560px){
+  .gallery .dolls-grid{grid-template-columns:1fr;gap:14px;max-width:420px}
+  .gallery .dolls-grid figure{border-width:5px;border-radius:16px}
+}
