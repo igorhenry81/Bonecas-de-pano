@@ -125,7 +125,6 @@ html = f'''<!doctype html>
 </div></section>
 
 <section class="section section--tint gallery" id="previas"><div class="content content--1180 section-flow">
-  <p class="gallery-cap">Acesso vitalício a mais de 70 videoaulas completas e detalhadas.</p>
   <div class="dolls-grid">{grid(dolls[:4])}</div>
   <p class="gallery-cap">roupinhas e sapatinhos...</p>
   <div class="dolls-grid">{grid(dolls[4:])}</div>
