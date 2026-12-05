@@ -109,3 +109,23 @@ button.btn.btn--outline{border:2px solid var(--green)}
   .plans-grid .plan-card .price strong{font-size:56px}
   .plans-grid .plan-card .btn{font-size:16.5px}
 }
+
+/* Tamanhos uniformes: textos, títulos e ícones parecidos em toda a página */
+:root{--t-corpo:16px;--t-card:20px;--t-secao:clamp(30px,4.2vw,42px)}
+.hero-bullets li span,.pain-chip span,.bridge,.gallery-cap,.levar-item,.mechanism-grid p,.mid-pitch-copy p,
+.audience-grid p,.plans-grid .plan-card li,.guarantee-card p,.safety-cards p,.steps-grid p,.faq summary,.faq p,
+.avatar-proof p,.closing small{font-size:var(--t-corpo)!important;line-height:1.45}
+.pain-chip span,.levar-item{font-weight:600}
+.plans-grid .plan-card li{font-weight:600}
+.mechanism-grid h3,.audience-grid h3,.steps-grid h3,.safety-cards h3{font-size:var(--t-card)!important}
+.section-title h2,.mid-pitch h2,.levar-title,.guarantee-card h2,.closing h2{font-size:var(--t-secao)!important;line-height:1.08}
+.gallery-cap--bonus{font-weight:700}
+.hero-bullets svg,.pain-chip svg,.audience-grid span svg,.levar-item svg,.plans-grid .plan-card li svg,
+.safety-cards svg,.steps-grid svg,.bonus-gain svg{width:20px!important;height:20px!important;flex:none}
+.mechanism-icon svg{width:24px;height:24px}
+.btn{font-size:17px}
+@media(max-width:560px){
+  :root{--t-corpo:15px;--t-card:19px;--t-secao:28px}
+  .btn{font-size:15.5px}
+  .hero h1{font-size:31px}
+}
