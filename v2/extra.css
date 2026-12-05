@@ -88,3 +88,24 @@ button.btn.btn--outline{border:2px solid var(--green)}
 .rail>figure{scroll-snap-align:start}
 .rail-arrow[disabled]{opacity:0;pointer-events:none}
 .rail-arrow{transition:opacity .2s}
+
+/* Planos mais visíveis: letras maiores e mais contraste */
+.plans-grid .plan-card h3{font-size:31px}
+.plans-grid .plan-badge{font-size:12px;padding:10px 20px}
+.plans-grid .plan-card li{font-size:15.5px;padding:11px 0;color:var(--ink)}
+.plans-grid .plan-card li svg{width:20px;height:20px}
+.plans-grid .plan-card li s{font-size:13px;color:#8a7f88}
+.plans-grid .plan-card li.off{color:#8e7d87}
+.plans-grid .plan-card li.off svg{color:#d08a8a}
+.plans-grid .plan-card .price small,.plans-grid .plan-card .price span{font-size:15px}
+.plans-grid .plan-card .price strong{font-size:64px}
+.plans-grid .plan-card .btn{min-height:64px;font-size:18px}
+.plans-grid .payment-trust{font-size:13px}
+@media(max-width:560px){
+  .plans-grid .plan-card h3{font-size:27px}
+  .plans-grid .plan-badge{font-size:11px}
+  .plans-grid .plan-card li{font-size:14.5px}
+  .plans-grid .plan-card li s{font-size:12px}
+  .plans-grid .plan-card .price strong{font-size:56px}
+  .plans-grid .plan-card .btn{font-size:16.5px}
+}
