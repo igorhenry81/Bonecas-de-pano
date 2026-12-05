@@ -134,3 +134,8 @@ button.btn.btn--outline{border:2px solid var(--green)}
 .hero-trust{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 16px;margin:2px 0 0;color:var(--muted);font-size:14px;font-weight:600;text-align:center}
 .hero-trust span{white-space:nowrap}
 @media(max-width:560px){.hero-trust{gap:6px 12px;font-size:13.5px;max-width:330px}}
+
+/* Trava a página na horizontal (nada passa da largura da tela) */
+html,body{max-width:100%;overflow-x:hidden}
+@supports(overflow:clip){html,body{overflow-x:clip}}
+.mid-pitch-media--generated img{width:100%;max-width:100%;height:auto}
