@@ -113,7 +113,7 @@ html = f'''<!doctype html>
   <div class="hero-media">{composition(eager=True)}</div>
   <ul class="hero-bullets">{''.join(f'<li>{ic("check")}<span>{b}</span></li>' for b in hero_bullets)}</ul>
   {btn('QUERO COMEÇAR AGORA')}
-  <div class="avatar-proof"><p>Acesso imediato · Garantia de 30 dias · A partir de R$ 10</p></div>
+  <p class="hero-trust"><span>✓ Acesso imediato</span><span>✓ Garantia de 30 dias</span><span>✓ A partir de R$ 10</span></p>
 </div></section>
 
 <section class="section pain"><div class="content content--880 section-flow">
