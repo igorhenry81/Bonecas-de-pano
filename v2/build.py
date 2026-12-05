@@ -62,7 +62,7 @@ vital_items = [('+70 videoaulas + moldes','R$ 129'),('Acesso vitalício','R$ 27'
                ('Atualizações com novas aulas','R$ 27'),('Mini curso de Amigurumi','R$ 27'),('100 moldes exclusivos','R$ 17'),
                ('Planner + Aula e molde Vovô Gnomo','R$ 30'),('Certificado, apostilas e listas de fornecedores e materiais',''),
                ('Guia dos 5 mil mensais e bônus especiais','')]
-basic_on = ['20 videoaulas','Garantia de 30 dias','Acesso por 1 ano']
+basic_on = ['20 videoaulas + moldes','Garantia de 30 dias','Acesso por 1 ano']
 basic_off = ['Mini curso de Amigurumi','Suporte VIP e Grupo VIP','100 moldes exclusivos','Certificado e apostilas','Atualizações com novas aulas','Bônus especiais']
 depos = [('depo-1.jpeg',472,1024),('depo-2.webp',473,1024),('depo-3.jpeg',473,1024),('depo-4.webp',473,1024),('depo-5.webp',473,1024)]
 moldes = ['molde-1.jpg','molde-2.jpg','molde-3.jpg','molde-4.jpg']
