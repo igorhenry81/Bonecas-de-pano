@@ -109,7 +109,7 @@ html = f'''<!doctype html>
 <main>
 <section class="hero"><div class="content content--860 hero-flow">
   <p class="hero-pill"><span aria-hidden="true"></span>CURSO BONECAS DE PANO DA MARIANA</p>
-  <h1>Pare de só admirar bonecas de pano. Comece a fazer as suas hoje.</h1>
+  <h1>Lucre criando e vendendo suas próprias bonecas de pano, feitas à mão por você.</h1>
   <div class="hero-media">{composition(eager=True)}</div>
   <ul class="hero-bullets">{''.join(f'<li>{ic("check")}<span>{b}</span></li>' for b in hero_bullets)}</ul>
   {btn('QUERO COMEÇAR AGORA')}
