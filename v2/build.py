@@ -148,8 +148,7 @@ html = f'''<!doctype html>
   <header class="section-title"><h2>Escolha <mark>seu plano</mark></h2><p>Pagamento único. Acesso liberado no seu e-mail logo após a compra.</p></header>
   <div class="tk-grid">
     <article class="tk tk--basic">
-      <p class="tk-badge tk-badge--basic">Para começar</p>
-      <h3>Comece com o <mark>Plano Básico</mark></h3>
+      <p class="tk-badge tk-badge--basic">Plano Básico</p>
       <ul>{''.join(f'<li>{ic("check",18)}<span>{t}</span></li>' for t in basic_on)}{''.join(f'<li class="off">{ic("x",18)}<span>{t}</span></li>' for t in basic_off)}</ul>
       <p class="tk-normal">Acesso por 1 ano</p>
       <p class="tk-price">R$10</p>
@@ -157,8 +156,7 @@ html = f'''<!doctype html>
       <button type="button" class="tk-btn tk-btn--ghost" id="btnBasico">QUERO O BÁSICO POR R$10</button>
     </article>
     <article class="tk tk--pro">
-      <p class="tk-badge">Mais escolhido · melhor oportunidade</p>
-      <h3>Garanta seu <mark>acesso vitalício</mark></h3>
+      <p class="tk-badge">⭐ Plano Vitalício · mais escolhido</p>
       <ul>{''.join(f'<li>{ic("check",18)}<span>{t}</span></li>' for t,_ in vital_items)}</ul>
       <p class="tk-normal">Valor normal: <s>R$299</s></p>
       <p class="tk-price">R$37</p>

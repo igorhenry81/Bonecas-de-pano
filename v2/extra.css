@@ -178,3 +178,5 @@ mark{background:linear-gradient(transparent 52%,#f6d365 52%,#f6d365 92%,transpar
   .tk::before{left:-14px}.tk::after{right:-14px}
   .tk-btn{font-size:15.5px;min-height:58px}
 }
+
+.tk-badge{margin-bottom:20px;font-size:14px}
