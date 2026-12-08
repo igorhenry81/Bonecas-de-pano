@@ -27,12 +27,6 @@ def ic(name, size=20, extra=''):
     return (f'<svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" '
             f'stroke-linejoin="round" aria-hidden="true" height="{size}" width="{size}" xmlns="http://www.w3.org/2000/svg"{extra}>{I[name]}</svg>')
 
-PV_IC = {
- 'coracao': '<svg viewBox="0 0 48 48" width="46" height="46" fill="none" stroke="#4c6b35" stroke-width="2.6" stroke-linejoin="round" aria-hidden="true"><path d="M24 41S6 30.5 6 17.5A9.5 9.5 0 0 1 24 13a9.5 9.5 0 0 1 18 4.5C42 30.5 24 41 24 41Z" fill="#eef3e6"/><path d="M24 33c0-7 3-12 9-15-6 0-9 3-9 9" stroke="#6d9a4a"/><path d="M24 33c0-5-2-8-6-10 4 0 6 2 6 6" stroke="#6d9a4a"/></svg>',
- 'etiqueta': '<svg viewBox="0 0 48 48" width="46" height="46" aria-hidden="true"><path d="M26 6h14v14L21 39a3 3 0 0 1-4 0L9 31a3 3 0 0 1 0-4Z" fill="#f1c232" stroke="#a77a08" stroke-width="2.4" stroke-linejoin="round"/><circle cx="34" cy="12" r="2.6" fill="#fff" stroke="#a77a08" stroke-width="2"/><text x="20" y="29" transform="rotate(-45 20 25)" font-size="10" font-weight="800" fill="#7a5600" font-family="Arial">R$</text></svg>',
- 'presente': '<svg viewBox="0 0 48 48" width="46" height="46" fill="none" stroke="#3d6e9e" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="18" width="32" height="8" rx="2" fill="#e3eef9"/><path d="M11 26v14h26V26" fill="#cfe1f3"/><path d="M24 18v22" stroke="#e0457b" stroke-width="3"/><path d="M24 18c-3-6-12-8-12-2 0 3 6 2 12 2Zm0 0c3-6 12-8 12-2 0 3-6 2-12 2Z" fill="#f7c6d6" stroke="#e0457b"/></svg>',
-}
-
 ARROW = '<span aria-hidden="true">→</span>'
 CK_COMPLETO = 'https://pay.kirvano.com/dad8aac4-d567-4c05-9198-59341f856875'
 CK_DOWNSELL = 'https://pay.kirvano.com/8319d1a3-9c57-474d-9250-d591d93b34b5'
@@ -160,48 +154,29 @@ html = f'''<!doctype html>
   <div class="mid-pitch-copy"><h2>Quantas vezes você deixou uma ideia de lado por não saber qual era o próximo passo?</h2><p>As aulas organizam o processo para você se concentrar em criar, da escolha do material ao acabamento final.</p>{btn('QUERO COMEÇAR AGORA')}</div>
 </div></section>
 
-<section class="section pv"><div class="content content--1120 section-flow">
-  <header class="section-title"><h2>Esse curso é <mark>pra você</mark> que...</h2><p>Três motivos diferentes, a mesma boneca linda nas suas mãos.</p></header>
-  <div class="pv-grid">
-    <article class="pv-card pv-card--verde"><span class="pv-ic">{PV_IC['coracao']}</span><span class="pv-tag">Terapia</span><h3>Quer um momento só seu</h3><p>Precisa de uma atividade que acalme a cabeça, tire o foco das preocupações e te reconecte com a sua criatividade.</p></article>
-    <article class="pv-card pv-card--amarelo"><span class="pv-ic">{PV_IC['etiqueta']}</span><span class="pv-tag">Renda extra</span><h3>Quer uma renda extra feita em casa</h3><p>Quer aprender bonecas que encantam e têm saída, para vender para conhecidas, em bazares ou pelas redes sociais.</p></article>
-    <article class="pv-card pv-card--azul"><span class="pv-ic">{PV_IC['presente']}</span><span class="pv-tag">Presentes</span><h3>Quer presentear quem ama</h3><p>Quer dar a filhos, netos e sobrinhos uma boneca exclusiva, feita com as suas próprias mãos.</p></article>
-  </div>
-  {btn('QUERO COMEÇAR AGORA')}
-</div></section>
-
-<section class="section prof"><div class="content content--1040 prof-grid">
-  <div class="prof-foto"><img src="/img/mariana.webp" alt="Mariana segurando uma boneca de pano feita por ela" loading="lazy" width="900" height="1125"></div>
-  <div class="prof-copy">
-    <p class="prof-tag">Sua professora</p>
-    <h2>Aprenda com a <mark>Mariana</mark>, sem sair de casa</h2>
-    <p>A Mariana é apaixonada por bonecas de pano e ensina cada etapa com calma, mostrando de perto cada ponto, cada molde e cada acabamento.</p>
-    <p>Você assiste quantas vezes quiser, no seu ritmo, e conta com suporte sempre que tiver dúvida.</p>
-    {btn('QUERO APRENDER COM A MARIANA')}
-  </div>
+<section class="section audiences"><div class="content content--1040 section-flow">
+  <header class="section-title"><h2>Este curso é para você se...</h2></header>
+  <div class="audience-grid">{''.join(f'<article><span>{ic("check")}</span><div><h3>{h}</h3><p>{p}</p></div></article>' for h,p in aud)}</div>
 </div></section>
 
 <section class="section offer" id="oferta"><div class="content content--1120 section-flow">
-  <header class="section-title"><h2>Escolha <mark>seu plano</mark></h2><p>Pagamento único. Acesso liberado no seu e-mail logo após a compra.</p></header>
-  <div class="tk-grid">
-    <article class="tk tk--basic">
-      <p class="tk-badge tk-badge--basic">Para começar</p>
-      <h3>Comece com o <mark>Plano Básico</mark></h3>
+  <header class="section-title"><h2>Escolha seu plano</h2><p>Pagamento único. Acesso liberado no seu e-mail logo após a compra.</p></header>
+  <div class="plans-grid">
+    <article class="plan-card plan-card--basic">
+      <p class="plan-badge plan-badge--basic">PARA COMEÇAR</p>
+      <h3>Plano Básico</h3>
       <ul>{''.join(f'<li>{ic("check",18)}<span>{t}</span></li>' for t in basic_on)}{''.join(f'<li class="off">{ic("x",18)}<span>{t}</span></li>' for t in basic_off)}</ul>
-      <p class="tk-normal">Acesso por 1 ano</p>
-      <p class="tk-price">R$10</p>
-      <p class="tk-unico">pagamento único</p>
-      <button type="button" class="tk-btn tk-btn--ghost" id="btnBasico">QUERO O BÁSICO POR R$10</button>
+      <div class="price"><small>Acesso por 1 ano</small><strong>R$ 10</strong><span>Pagamento único</span></div>
+      <button type="button" class="btn btn--outline" id="btnBasico">QUERO O PLANO BÁSICO{ARROW}</button>
     </article>
-    <article class="tk tk--pro">
-      <p class="tk-badge">Mais escolhido · melhor oportunidade</p>
-      <h3>Garanta seu <mark>acesso vitalício</mark></h3>
-      <ul>{''.join(f'<li>{ic("check",18)}<span>{t}</span></li>' for t,_ in vital_items)}</ul>
-      <p class="tk-normal">Valor normal: <s>R$299</s></p>
-      <p class="tk-price">R$37</p>
-      <p class="tk-unico">pagamento único</p>
-      <a class="tk-btn" href="{CK_COMPLETO}">SIM! QUERO O VITALÍCIO POR R$37</a>
-      <p class="tk-nota">Acesso imediato no seu e-mail · Garantia de 30 dias · Cartão ou PIX</p>
+    <article class="plan-card">
+      <p class="plan-badge">OFERTA ESPECIAL</p>
+      <h3>Plano Vitalício</h3>
+      <div class="plan-mockup">{composition(compact=True)}</div>
+      <ul>{''.join(f'<li>{ic("check",18)}<span>{t}</span>{f"<s>{p}</s>" if p else ""}</li>' for t,p in vital_items)}</ul>
+      <div class="price"><small>De <s>R$ 299</s> por</small><strong>R$ 37</strong><span>Pagamento único · acesso vitalício</span></div>
+      <a class="btn" href="{CK_COMPLETO}">QUERO O PLANO VITALÍCIO{ARROW}</a>
+      <div class="payment-trust"><span>{ic("shield",16)}Garantia de 30 dias</span><span>{ic("zap",16)}Acesso imediato</span><span>{ic("card",16)}Cartão ou PIX</span></div>
     </article>
   </div>
 </div></section>
