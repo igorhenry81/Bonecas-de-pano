@@ -153,7 +153,7 @@ html = f'''<!doctype html>
       <p class="tk-normal">Acesso por 1 ano</p>
       <p class="tk-price">R$10</p>
       <p class="tk-unico">pagamento único</p>
-      <button type="button" class="tk-btn tk-btn--ghost" id="btnBasico">QUERO O BÁSICO POR R$10</button>
+      <button type="button" class="tk-btn tk-btn--ghost" id="btnBasico">QUERO O PLANO BÁSICO</button>
     </article>
     <article class="tk tk--pro">
       <p class="tk-badge">⭐ Plano Vitalício · mais escolhido</p>
@@ -161,7 +161,7 @@ html = f'''<!doctype html>
       <p class="tk-normal">Valor normal: <s>R$299</s></p>
       <p class="tk-price">R$37</p>
       <p class="tk-unico">pagamento único</p>
-      <a class="tk-btn" href="{CK_COMPLETO}">SIM! QUERO O VITALÍCIO POR R$37</a>
+      <a class="tk-btn" href="{CK_COMPLETO}">SIM! QUERO O PLANO VITALÍCIO</a>
       <p class="tk-nota">Acesso imediato no seu e-mail · Garantia de 30 dias · Cartão ou PIX</p>
     </article>
   </div>
