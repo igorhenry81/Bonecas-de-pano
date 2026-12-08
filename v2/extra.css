@@ -204,10 +204,3 @@ mark{background:linear-gradient(transparent 52%,#f6d365 52%,#f6d365 92%,transpar
   .tk::before{left:-14px}.tk::after{right:-14px}
   .tk-btn{font-size:15.5px;min-height:58px}
 }
-
-/* Seção "Imagine" */
-.imagine .imagine-foto{height:auto;aspect-ratio:1/1;max-width:440px;margin:0 auto}
-.imagine .imagine-foto img{width:100%;height:100%;object-fit:cover;border-radius:28px;border:6px solid #fff;box-shadow:0 20px 44px rgba(58,20,48,.16)}
-.imagine .mid-pitch-copy p{margin:0 0 12px}
-.imagine .mid-pitch-copy h2 mark{white-space:nowrap}
-@media(max-width:860px){.imagine .mid-pitch-copy h2 mark{white-space:normal}}

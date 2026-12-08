@@ -122,6 +122,13 @@ html = f'''<!doctype html>
   <p class="hero-trust"><span>✓ Acesso imediato</span><span>✓ Garantia de 30 dias</span><span>✓ A partir de R$ 10</span></p>
 </div></section>
 
+<section class="section pain"><div class="content content--880 section-flow">
+  <header class="section-title"><h2>Fazer bonecas de pano não precisa ser uma confusão.</h2></header>
+  <div class="ornament" aria-hidden="true"><span></span></div>
+  <div class="pain-grid">{''.join(f'<div class="pain-chip">{ic(i,18)}<span>{t}</span></div>' for i,t in pains)}</div>
+  <p class="bridge">Quem termina uma boneca que ama aprende com <strong>um passo a passo claro, que dá para seguir do começo ao fim.</strong></p>
+</div></section>
+
 <section class="section section--tint gallery" id="previas"><div class="content content--1180 section-flow">
   <div class="dolls-grid">{grid(dolls[:4])}</div>
   <p class="gallery-cap">roupinhas e sapatinhos...</p>
@@ -141,6 +148,18 @@ html = f'''<!doctype html>
   </div>
 </div></section>
 
+<section class="section mechanism"><div class="content content--1120 section-flow">
+  <header class="section-title"><h2>Uma etapa clara para cada parte da sua boneca.</h2></header>
+  <div class="mechanism-grid">{''.join(f'<article><span class="mechanism-icon">{ic(i,25)}</span><h3>{h}</h3><p>{p}</p></article>' for i,h,p in mech)}</div>
+  <p class="mechanism-close">Você não precisa adivinhar a ordem. Abra a aula, separe o material e siga a etapa da vez.</p>
+  {btn('QUERO COMEÇAR AGORA')}
+</div></section>
+
+<section class="section mid-pitch"><div class="content content--1040 mid-pitch-grid">
+  <div class="mid-pitch-media mid-pitch-media--generated"><img alt="Aula do curso passando no celular" loading="lazy" width="754" height="474" src="/v2/assets/phone-clase.webp"></div>
+  <div class="mid-pitch-copy"><h2>Quantas vezes você deixou uma ideia de lado por não saber qual era o próximo passo?</h2><p>As aulas organizam o processo para você se concentrar em criar, da escolha do material ao acabamento final.</p>{btn('QUERO COMEÇAR AGORA')}</div>
+</div></section>
+
 <section class="section pv"><div class="content content--1120 section-flow">
   <header class="section-title"><h2>Esse curso é <mark>pra você</mark> que...</h2><p>Três motivos diferentes, a mesma boneca linda nas suas mãos.</p></header>
   <div class="pv-grid">
@@ -151,11 +170,6 @@ html = f'''<!doctype html>
   {btn('QUERO COMEÇAR AGORA')}
 </div></section>
 
-<section class="section section--tint mid-pitch imagine"><div class="content content--1040 mid-pitch-grid">
-  <div class="mid-pitch-media imagine-foto"><img alt="Boneca de pano feita à mão" loading="lazy" width="400" height="400" src="/img/boneca-2.webp"></div>
-  <div class="mid-pitch-copy"><h2>Imagine entregar uma boneca <mark>feita por você</mark></h2><p>Imagine a carinha de uma criança abrindo o presente e encontrando uma boneca que você costurou, ponto por ponto. Ou uma conhecida te mandando mensagem: "faz uma dessas pra mim?".</p><p>É isso que muda quando você aprende com um passo a passo claro, do molde ao acabamento.</p>{btn('QUERO COMEÇAR AGORA')}</div>
-</div></section>
-
 <section class="section prof"><div class="content content--1040 prof-grid">
   <div class="prof-foto"><img src="/img/mariana.webp" alt="Mariana segurando uma boneca de pano feita por ela" loading="lazy" width="900" height="1125"></div>
   <div class="prof-copy">
@@ -164,15 +178,6 @@ html = f'''<!doctype html>
     <p>A Mariana é apaixonada por bonecas de pano e ensina cada etapa com calma, mostrando de perto cada ponto, cada molde e cada acabamento.</p>
     <p>Você assiste quantas vezes quiser, no seu ritmo, e conta com suporte sempre que tiver dúvida.</p>
     {btn('QUERO APRENDER COM A MARIANA')}
-  </div>
-</div></section>
-
-<section class="section section--tint testimonials"><div class="content content--1180 section-flow">
-  <header class="section-title"><h2>O que as alunas estão dizendo</h2><p>Mensagens reais que alunas do curso nos enviaram.</p></header>
-  <div class="rail-stage testimonial-rail">
-    <button type="button" class="rail-arrow rail-arrow--left" aria-label="Ver mensagens anteriores">{ic("left",22)}</button>
-    <div class="rail" tabindex="0" aria-label="Mensagens de alunas">{''.join(f'<figure class="testimonial-card"><img alt="Mensagem de uma aluna do curso {n+1}" loading="lazy" width="{w}" height="{h}" src="/img/{f}"></figure>' for n,(f,w,h) in enumerate(depos))}</div>
-    <button type="button" class="rail-arrow rail-arrow--right" aria-label="Ver próximas mensagens">{ic("right",22)}</button>
   </div>
 </div></section>
 
@@ -201,12 +206,31 @@ html = f'''<!doctype html>
   </div>
 </div></section>
 
+<section class="section section--tint testimonials"><div class="content content--1180 section-flow">
+  <header class="section-title"><h2>O que as alunas estão dizendo</h2><p>Mensagens reais que alunas do curso nos enviaram.</p></header>
+  <div class="rail-stage testimonial-rail">
+    <button type="button" class="rail-arrow rail-arrow--left" aria-label="Ver mensagens anteriores">{ic("left",22)}</button>
+    <div class="rail" tabindex="0" aria-label="Mensagens de alunas">{''.join(f'<figure class="testimonial-card"><img alt="Mensagem de uma aluna do curso {n+1}" loading="lazy" width="{w}" height="{h}" src="/img/{f}"></figure>' for n,(f,w,h) in enumerate(depos))}</div>
+    <button type="button" class="rail-arrow rail-arrow--right" aria-label="Ver próximas mensagens">{ic("right",22)}</button>
+  </div>
+</div></section>
+
 <section class="section purchase-safety"><div class="content content--1000 safety-layout">
   <article class="guarantee-card">{ic("shield",34)}<h2>Garantia de 30 dias</h2><p>Se não ficar satisfeita com o conteúdo, é só pedir o reembolso de 100% em até 30 dias após a compra.</p></article>
   <div class="safety-cards">
     <article>{ic("card",22)}<div><h3>Compra segura</h3><p>O pagamento é processado na plataforma de checkout, por cartão ou PIX.</p></div></article>
     <article>{ic("mail",22)}<div><h3>Acesso por e-mail</h3><p>Você recebe seus dados de acesso assim que o pagamento é confirmado.</p></div></article>
   </div>
+</div></section>
+
+<section class="section section--tint access-steps"><div class="content content--980 section-flow">
+  <header class="section-title"><h2>Como funciona depois da compra</h2></header>
+  <div class="steps-grid">
+    <article><span>1</span>{ic("card",22)}<h3>Faça sua compra</h3><p>Escolha cartão de crédito ou PIX no checkout.</p></article>
+    <article><span>2</span>{ic("mail",22)}<h3>Receba seu acesso</h3><p>O login chega no seu e-mail logo após a confirmação.</p></article>
+    <article><span>3</span>{ic("devices",22)}<h3>Comece a criar</h3><p>Assista pelo celular, tablet ou computador.</p></article>
+  </div>
+  {btn('QUERO ACESSAR O CURSO')}
 </div></section>
 
 <section class="section faq"><div class="content content--780 section-flow">
@@ -220,7 +244,6 @@ html = f'''<!doctype html>
   {btn('QUERO ACESSAR O CURSO')}
   <small>Curso online · Garantia de 30 dias</small>
 </div></section>
-
 </main>
 <footer class="footer"><div class="footer-inner"><p>Curso Bonecas de Pano.</p><p class="footer-legal">Os resultados dependem da prática e do processo de cada pessoa.</p><p>© 2026 Todos os direitos reservados.</p></div></footer>
 
