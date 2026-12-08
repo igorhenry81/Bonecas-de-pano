@@ -184,3 +184,8 @@ mark{background:linear-gradient(transparent 52%,#f6d365 52%,#f6d365 92%,transpar
 .tk .payment-trust{margin-top:16px;width:100%}
 .tk .payment-trust svg{width:16px!important;height:16px!important}
 .tk .payment-trust{font-size:13px}
+
+/* Bonecas mais perto do primeiro bloco */
+.hero{padding-bottom:40px!important}
+.gallery{padding-top:36px!important}
+@media(max-width:560px){.hero{padding-bottom:26px!important}.gallery{padding-top:20px!important}}
