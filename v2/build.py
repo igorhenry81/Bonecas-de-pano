@@ -116,13 +116,6 @@ html = f'''<!doctype html>
   <p class="hero-trust"><span>✓ Acesso imediato</span><span>✓ Garantia de 30 dias</span><span>✓ A partir de R$ 10</span></p>
 </div></section>
 
-<section class="section pain"><div class="content content--880 section-flow">
-  <header class="section-title"><h2>Fazer bonecas de pano não precisa ser uma confusão.</h2></header>
-  <div class="ornament" aria-hidden="true"><span></span></div>
-  <div class="pain-grid">{''.join(f'<div class="pain-chip">{ic(i,18)}<span>{t}</span></div>' for i,t in pains)}</div>
-  <p class="bridge">Quem termina uma boneca que ama aprende com <strong>um passo a passo claro, que dá para seguir do começo ao fim.</strong></p>
-</div></section>
-
 <section class="section section--tint gallery" id="previas"><div class="content content--1180 section-flow">
   <div class="dolls-grid">{grid(dolls[:4])}</div>
   <p class="gallery-cap">roupinhas e sapatinhos...</p>
@@ -142,51 +135,37 @@ html = f'''<!doctype html>
   </div>
 </div></section>
 
-<section class="section mechanism"><div class="content content--1120 section-flow">
-  <header class="section-title"><h2>Uma etapa clara para cada parte da sua boneca.</h2></header>
-  <div class="mechanism-grid">{''.join(f'<article><span class="mechanism-icon">{ic(i,25)}</span><h3>{h}</h3><p>{p}</p></article>' for i,h,p in mech)}</div>
-  <p class="mechanism-close">Você não precisa adivinhar a ordem. Abra a aula, separe o material e siga a etapa da vez.</p>
-  {btn('QUERO COMEÇAR AGORA')}
-</div></section>
-
-<section class="section mid-pitch"><div class="content content--1040 mid-pitch-grid">
-  <div class="mid-pitch-media mid-pitch-media--generated"><img alt="Aula do curso passando no celular" loading="lazy" width="754" height="474" src="/v2/assets/phone-clase.webp"></div>
-  <div class="mid-pitch-copy"><h2>Quantas vezes você deixou uma ideia de lado por não saber qual era o próximo passo?</h2><p>As aulas organizam o processo para você se concentrar em criar, da escolha do material ao acabamento final.</p>{btn('QUERO COMEÇAR AGORA')}</div>
-</div></section>
-
-<section class="section audiences"><div class="content content--1040 section-flow">
-  <header class="section-title"><h2>Este curso é para você se...</h2></header>
-  <div class="audience-grid">{''.join(f'<article><span>{ic("check")}</span><div><h3>{h}</h3><p>{p}</p></div></article>' for h,p in aud)}</div>
-</div></section>
-
-<section class="section offer" id="oferta"><div class="content content--1120 section-flow">
-  <header class="section-title"><h2>Escolha seu plano</h2><p>Pagamento único. Acesso liberado no seu e-mail logo após a compra.</p></header>
-  <div class="plans-grid">
-    <article class="plan-card plan-card--basic">
-      <p class="plan-badge plan-badge--basic">PARA COMEÇAR</p>
-      <h3>Plano Básico</h3>
-      <ul>{''.join(f'<li>{ic("check",18)}<span>{t}</span></li>' for t in basic_on)}{''.join(f'<li class="off">{ic("x",18)}<span>{t}</span></li>' for t in basic_off)}</ul>
-      <div class="price"><small>Acesso por 1 ano</small><strong>R$ 10</strong><span>Pagamento único</span></div>
-      <button type="button" class="btn btn--outline" id="btnBasico">QUERO O PLANO BÁSICO{ARROW}</button>
-    </article>
-    <article class="plan-card">
-      <p class="plan-badge">OFERTA ESPECIAL</p>
-      <h3>Plano Vitalício</h3>
-      <div class="plan-mockup">{composition(compact=True)}</div>
-      <ul>{''.join(f'<li>{ic("check",18)}<span>{t}</span>{f"<s>{p}</s>" if p else ""}</li>' for t,p in vital_items)}</ul>
-      <div class="price"><small>De <s>R$ 299</s> por</small><strong>R$ 37</strong><span>Pagamento único · acesso vitalício</span></div>
-      <a class="btn" href="{CK_COMPLETO}">QUERO O PLANO VITALÍCIO{ARROW}</a>
-      <div class="payment-trust"><span>{ic("shield",16)}Garantia de 30 dias</span><span>{ic("zap",16)}Acesso imediato</span><span>{ic("card",16)}Cartão ou PIX</span></div>
-    </article>
-  </div>
-</div></section>
-
-<section class="section section--tint testimonials"><div class="content content--1180 section-flow">
+<section class="section testimonials"><div class="content content--1180 section-flow">
   <header class="section-title"><h2>O que as alunas estão dizendo</h2><p>Mensagens reais que alunas do curso nos enviaram.</p></header>
   <div class="rail-stage testimonial-rail">
     <button type="button" class="rail-arrow rail-arrow--left" aria-label="Ver mensagens anteriores">{ic("left",22)}</button>
     <div class="rail" tabindex="0" aria-label="Mensagens de alunas">{''.join(f'<figure class="testimonial-card"><img alt="Mensagem de uma aluna do curso {n+1}" loading="lazy" width="{w}" height="{h}" src="/img/{f}"></figure>' for n,(f,w,h) in enumerate(depos))}</div>
     <button type="button" class="rail-arrow rail-arrow--right" aria-label="Ver próximas mensagens">{ic("right",22)}</button>
+  </div>
+</div></section>
+
+<section class="section offer" id="oferta"><div class="content content--1120 section-flow">
+  <header class="section-title"><h2>Escolha <mark>seu plano</mark></h2><p>Pagamento único. Acesso liberado no seu e-mail logo após a compra.</p></header>
+  <div class="tk-grid">
+    <article class="tk tk--basic">
+      <p class="tk-badge tk-badge--basic">Para começar</p>
+      <h3>Comece com o <mark>Plano Básico</mark></h3>
+      <ul>{''.join(f'<li>{ic("check",18)}<span>{t}</span></li>' for t in basic_on)}{''.join(f'<li class="off">{ic("x",18)}<span>{t}</span></li>' for t in basic_off)}</ul>
+      <p class="tk-normal">Acesso por 1 ano</p>
+      <p class="tk-price">R$10</p>
+      <p class="tk-unico">pagamento único</p>
+      <button type="button" class="tk-btn tk-btn--ghost" id="btnBasico">QUERO O BÁSICO POR R$10</button>
+    </article>
+    <article class="tk tk--pro">
+      <p class="tk-badge">Mais escolhido · melhor oportunidade</p>
+      <h3>Garanta seu <mark>acesso vitalício</mark></h3>
+      <ul>{''.join(f'<li>{ic("check",18)}<span>{t}</span></li>' for t,_ in vital_items)}</ul>
+      <p class="tk-normal">Valor normal: <s>R$299</s></p>
+      <p class="tk-price">R$37</p>
+      <p class="tk-unico">pagamento único</p>
+      <a class="tk-btn" href="{CK_COMPLETO}">SIM! QUERO O VITALÍCIO POR R$37</a>
+      <p class="tk-nota">Acesso imediato no seu e-mail · Garantia de 30 dias · Cartão ou PIX</p>
+    </article>
   </div>
 </div></section>
 
@@ -198,27 +177,11 @@ html = f'''<!doctype html>
   </div>
 </div></section>
 
-<section class="section section--tint access-steps"><div class="content content--980 section-flow">
-  <header class="section-title"><h2>Como funciona depois da compra</h2></header>
-  <div class="steps-grid">
-    <article><span>1</span>{ic("card",22)}<h3>Faça sua compra</h3><p>Escolha cartão de crédito ou PIX no checkout.</p></article>
-    <article><span>2</span>{ic("mail",22)}<h3>Receba seu acesso</h3><p>O login chega no seu e-mail logo após a confirmação.</p></article>
-    <article><span>3</span>{ic("devices",22)}<h3>Comece a criar</h3><p>Assista pelo celular, tablet ou computador.</p></article>
-  </div>
-  {btn('QUERO ACESSAR O CURSO')}
-</div></section>
-
 <section class="section faq"><div class="content content--780 section-flow">
   <header class="section-title"><h2>Perguntas frequentes</h2></header>
   <div class="faq-list">{''.join(f'<details><summary>{q}</summary><p>{a}</p></details>' for q,a in faq)}</div>
 </div></section>
 
-<section class="closing"><div class="content content--780 closing-inner">
-  <p>COMECE A CRIAR NO SEU RITMO</p>
-  <h2>Dê vida às suas <em>próprias bonecas de pano.</em></h2>
-  {btn('QUERO ACESSAR O CURSO')}
-  <small>Curso online · Garantia de 30 dias</small>
-</div></section>
 </main>
 <footer class="footer"><div class="footer-inner"><p>Curso Bonecas de Pano.</p><p class="footer-legal">Os resultados dependem da prática e do processo de cada pessoa.</p><p>© 2026 Todos os direitos reservados.</p></div></footer>
 
