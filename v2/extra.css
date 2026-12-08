@@ -180,3 +180,7 @@ mark{background:linear-gradient(transparent 52%,#f6d365 52%,#f6d365 92%,transpar
 }
 
 .tk-badge{margin-bottom:20px;font-size:14px}
+
+.tk .payment-trust{margin-top:16px;width:100%}
+.tk .payment-trust svg{width:16px!important;height:16px!important}
+.tk .payment-trust{font-size:13px}

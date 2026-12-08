@@ -162,7 +162,7 @@ html = f'''<!doctype html>
       <p class="tk-price">R$37</p>
       <p class="tk-unico">pagamento único</p>
       <a class="tk-btn" href="{CK_COMPLETO}">SIM! QUERO O PLANO VITALÍCIO</a>
-      <p class="tk-nota">Acesso imediato no seu e-mail · Garantia de 30 dias · Cartão ou PIX</p>
+      <div class="payment-trust">{ic("shield",16)and''}<span>{ic("shield",16)}Garantia de 30 dias</span><span>{ic("zap",16)}Acesso imediato</span><span>{ic("card",16)}Cartão ou PIX</span></div>
     </article>
   </div>
 </div></section>
