@@ -95,6 +95,12 @@ html = f'''<!doctype html>
     <link rel="preload" as="image" href="/img/hero.webp" fetchpriority="high" />
     <link rel="preload" as="font" type="font/woff2" href="/v2/fonts/fira-condensed-800.woff2" crossorigin />
     <link rel="preload" as="font" type="font/woff2" href="/v2/fonts/fira-sans-400.woff2" crossorigin />
+    <!-- Conexões antecipadas: o PageView sai mais rápido -->
+    <link rel="preconnect" href="https://trackk.bonecasdepano.com.br" />
+    <link rel="preconnect" href="https://connect.facebook.net" crossorigin />
+    <link rel="preconnect" href="https://www.facebook.com" />
+    <link rel="preload" as="script" href="https://trackk.bonecasdepano.com.br/api/t/tracker.js?tid=3640a620-12ee-4666-8caf-b9c938386127" />
+    <link rel="preload" as="script" href="https://connect.facebook.net/en_US/fbevents.js" />
     <!-- Rastreamento (Sentinel) -->
     <script>
     (function(s,e,n,t,i){{s[n]=s[n]||function(){{(s[n].q=s[n].q||[]).push(arguments)}};
