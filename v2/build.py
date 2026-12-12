@@ -118,7 +118,6 @@ html = f'''<!doctype html>
   <h1>Lucre criando e vendendo suas próprias bonecas de pano, feitas à mão por você.</h1>
   <div class="hero-media">{composition(eager=True)}</div>
   <ul class="hero-bullets">{''.join(f'<li>{ic("check")}<span>{b}</span></li>' for b in hero_bullets)}</ul>
-  {btn('QUERO COMEÇAR AGORA')}
   <p class="hero-trust"><span>✓ Acesso imediato</span><span>✓ Garantia de 30 dias</span><span>✓ A partir de R$ 10</span></p>
 </div></section>
 
@@ -152,7 +151,6 @@ html = f'''<!doctype html>
   <header class="section-title"><h2>Uma etapa clara para cada parte da sua boneca.</h2></header>
   <div class="mechanism-grid">{''.join(f'<article><span class="mechanism-icon">{ic(i,25)}</span><h3>{h}</h3><p>{p}</p></article>' for i,h,p in mech)}</div>
   <p class="mechanism-close">Você não precisa adivinhar a ordem. Abra a aula, separe o material e siga a etapa da vez.</p>
-  {btn('QUERO COMEÇAR AGORA')}
 </div></section>
 
 <section class="section mid-pitch"><div class="content content--1040 mid-pitch-grid">
