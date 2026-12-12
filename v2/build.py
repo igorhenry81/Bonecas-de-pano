@@ -171,15 +171,15 @@ html = f'''<!doctype html>
       <h3>Plano Básico</h3>
       <ul>{''.join(f'<li>{ic("check",18)}<span>{t}</span></li>' for t in basic_on)}{''.join(f'<li class="off">{ic("x",18)}<span>{t}</span></li>' for t in basic_off)}</ul>
       <div class="price"><small>Acesso por 1 ano</small><strong>R$ 10</strong><span>Pagamento único</span></div>
-      <button type="button" class="btn btn--outline" id="btnBasico">QUERO O PLANO BÁSICO{ARROW}</button>
+      <a class="btn btn--outline" href="{CK_BASICO}">QUERO O PLANO BÁSICO{ARROW}</a>
     </article>
     <article class="plan-card">
       <p class="plan-badge">OFERTA ESPECIAL</p>
       <h3>Plano Vitalício</h3>
       <div class="plan-mockup">{composition(compact=True)}</div>
       <ul>{''.join(f'<li>{ic("check",18)}<span>{t}</span>{f"<s>{p}</s>" if p else ""}</li>' for t,p in vital_items)}</ul>
-      <div class="price"><small>De <s>R$ 299</s> por</small><strong>R$ 37</strong><span>Pagamento único · acesso vitalício</span></div>
-      <a class="btn" href="{CK_COMPLETO}">QUERO O PLANO VITALÍCIO{ARROW}</a>
+      <div class="price"><small>De <s>R$ 299</s> por</small><strong>R$ 27</strong><span>Pagamento único · acesso vitalício</span></div>
+      <a class="btn" href="{CK_DOWNSELL}">QUERO O PLANO VITALÍCIO{ARROW}</a>
       <div class="payment-trust"><span>{ic("shield",16)}Garantia de 30 dias</span><span>{ic("zap",16)}Acesso imediato</span><span>{ic("card",16)}Cartão ou PIX</span></div>
     </article>
   </div>
@@ -226,26 +226,7 @@ html = f'''<!doctype html>
 </main>
 <footer class="footer"><div class="footer-inner"><p>Curso Bonecas de Pano.</p><p class="footer-legal">Os resultados dependem da prática e do processo de cada pessoa.</p><p>© 2026 Todos os direitos reservados.</p></div></footer>
 
-<!-- Popup ao escolher o Básico -->
-<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitulo">
-  <div class="caixa">
-    <button class="x" type="button" aria-label="Fechar" id="mFechar">×</button>
-    <div class="alerta">🔥 OFERTA LIMITADA · SOMENTE AGORA</div>
-    <h3 id="mTitulo">Espere! Antes de continuar…</h3>
-    <div class="aviso">⚠️ Essa condição especial expira em:</div>
-    <div class="tempo" id="tempo">05:00</div>
-    <ul>
-      <li>❌ O Básico não inclui o bônus dos 100 moldes</li>
-      <li>❌ Nem as novas atualizações</li>
-      <li>❌ Nem os materiais extras e bônus</li>
-    </ul>
-    <div>Tenha <b>tudo incluso + acesso vitalício</b></div>
-    <div class="preco2">de <s>R$ 37</s> por apenas <b>R$ 27</b></div>
-    <a class="btn" href="{CK_DOWNSELL}">QUERO O COMPLETO (R$ 27)</a>
-    <div class="ou">ou</div>
-    <a class="cont" href="{CK_BASICO}">Continuar no Básico (R$ 10)</a>
-  </div>
-</div>
+
 
 <script>
 /* Carrosséis: setas e arrastar com o mouse */
@@ -264,23 +245,6 @@ document.querySelectorAll('.rail-stage').forEach(function(st){{
   r.addEventListener('dragstart',function(e){{e.preventDefault()}});
 }});
 
-/* Popup ao clicar no Básico */
-var modal=document.getElementById('modal'),timer;
-function abrir(){{
-  modal.classList.add('on');
-  var s=300,el=document.getElementById('tempo');
-  clearInterval(timer);
-  timer=setInterval(function(){{
-    s=Math.max(0,s-1);
-    el.textContent=String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');
-    if(!s)clearInterval(timer);
-  }},1000);
-}}
-function fechar(){{modal.classList.remove('on');clearInterval(timer)}}
-document.getElementById('btnBasico').addEventListener('click',abrir);
-document.getElementById('mFechar').addEventListener('click',fechar);
-modal.addEventListener('click',function(e){{if(e.target===modal)fechar()}});
-document.addEventListener('keydown',function(e){{if(e.key==='Escape')fechar()}});
 </script>
   </body>
 </html>
