@@ -28,9 +28,9 @@ def ic(name, size=20, extra=''):
             f'stroke-linejoin="round" aria-hidden="true" height="{size}" width="{size}" xmlns="http://www.w3.org/2000/svg"{extra}>{I[name]}</svg>')
 
 ARROW = '<span aria-hidden="true">→</span>'
-CK_COMPLETO = 'https://pay.kirvano.com/dad8aac4-d567-4c05-9198-59341f856875'
-CK_DOWNSELL = 'https://pay.kirvano.com/8319d1a3-9c57-474d-9250-d591d93b34b5'
-CK_BASICO = 'https://pay.kirvano.com/a374ddce-db29-4779-b961-b2ea7ff1499c'
+CK_COMPLETO = 'https://pay.cakto.com.br/gqdhxu7_283015'
+CK_DOWNSELL = 'https://pay.cakto.com.br/zbdezu9'
+CK_BASICO = 'https://pay.cakto.com.br/32yhx64'
 
 def composition(compact=False, eager=False):
     lazy = '' if eager else ' loading="lazy"'
