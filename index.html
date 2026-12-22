@@ -148,6 +148,17 @@ footer{text-align:center;color:#7a7a7a;font:400 13px/1.5 Roboto,sans-serif;paddi
   .depo .lista{max-width:315px;margin:0 auto}
 }
 
+/* Botões mais profissionais */
+.btn-oferta{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;max-width:353px;min-height:62px;padding:16px 22px;border-radius:12px;background:linear-gradient(180deg,#2fcf4f 0%,#1fa83a 100%);color:#fff;font:800 17px/1.2 Poppins,sans-serif;letter-spacing:.02em;text-transform:uppercase;text-align:center;text-decoration:none;border:0;box-shadow:0 5px 0 #157a2a,0 12px 26px rgba(31,168,58,.35);transition:transform .15s ease,box-shadow .15s ease,filter .15s ease;-webkit-tap-highlight-color:transparent}
+.btn-oferta::after{content:"→";font-size:20px;line-height:1;transition:transform .15s ease}
+.btn-oferta:hover{transform:translateY(-2px);filter:brightness(1.05)}
+.btn-oferta:hover::after{transform:translateX(3px)}
+.btn-oferta:active{transform:translateY(3px);box-shadow:0 2px 0 #157a2a,0 6px 14px rgba(31,168,58,.3)}
+.plano .seguro{margin-top:-10px;color:#7a7a7a;font:500 12.5px/1.4 Roboto,sans-serif;text-align:center}
+.btn-basic,.btn-premium{border-radius:12px!important;font-family:Poppins,Arial,sans-serif!important;letter-spacing:.02em}
+.btn-premium{background:linear-gradient(180deg,#2fcf4f 0%,#1fa83a 100%)!important;box-shadow:0 5px 0 #157a2a,0 10px 22px rgba(31,168,58,.32)!important}
+@media(max-width:768px){.btn-oferta{font-size:16px;min-height:58px}}
+
 /* Popup do Básico (igual ao WordPress) */
 :root{--green:#11b315;--green-dark:#0d8e11;--red:#e53935}
 .up-overlay{position:fixed;inset:0;display:none;justify-content:center;align-items:center;background:rgba(0,0,0,.6);z-index:9999;font-family:Arial,sans-serif}
@@ -266,11 +277,13 @@ footer{text-align:center;color:#7a7a7a;font:400 13px/1.5 Roboto,sans-serif;paddi
     <div class="grid">
       <div class="plano">
         <img src="/img/plano-basico.webp" alt="Plano Básico: acesso por 1 ano, R$10" width="353" height="1024" loading="lazy">
-        <a class="btn-oferta" role="button" id="btnBasico" href="#">Sim, eu quero essa Oferta!</a>
+        <a class="btn-oferta" role="button" id="btnBasico" href="#">Sim, eu quero essa oferta</a>
+        <p class="seguro">🔒 Compra 100% segura · Cartão ou PIX</p>
       </div>
       <div class="plano">
         <img src="/img/plano-vitalicio.webp" alt="Plano Vitalício: acesso vitalício, R$37" width="353" height="1024" loading="lazy">
-        <a class="btn-oferta" href="https://pay.kirvano.com/dad8aac4-d567-4c05-9198-59341f856875">Sim, eu quero essa Oferta!</a>
+        <a class="btn-oferta" href="https://pay.kirvano.com/dad8aac4-d567-4c05-9198-59341f856875">Sim, eu quero essa oferta</a>
+        <p class="seguro">🔒 Compra 100% segura · Cartão ou PIX</p>
       </div>
     </div>
   </div>
