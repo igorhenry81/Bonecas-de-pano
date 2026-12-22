@@ -252,7 +252,5 @@ document.querySelectorAll('.rail-stage').forEach(function(st){{
 
 base = os.path.dirname(os.path.abspath(__file__))
 open(os.path.join(base, 'index.html'), 'w', encoding='utf-8').write(html)
-# Página principal do domínio: mesma página, sem o noindex
-principal = html.replace('    <meta name="robots" content="noindex" />\n', '')
-open(os.path.join(base, '..', 'index.html'), 'w', encoding='utf-8').write(principal)
+# A página principal (/) agora é a cópia do WordPress, feita à parte em /index.html
 print('ok', len(html))
