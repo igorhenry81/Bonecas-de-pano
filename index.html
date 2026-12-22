@@ -130,14 +130,22 @@ footer{text-align:center;color:#7a7a7a;font:400 13px/1.5 Roboto,sans-serif;paddi
   .faq h3{font-size:26px}
 }
 
-/* Ajustes: primeira copy e imagens menores */
-.hero h1{text-wrap:balance;max-width:520px;letter-spacing:-.01em}
-.grid4:not(.grid4--ami){max-width:920px}
-.depo .lista{max-width:960px;margin:0 auto}
+/* Ajustes: copy e imagens no tamanho do WordPress */
+.hero h1{max-width:620px;color:#000;font:700 29px/1.5 Montserrat,sans-serif}
+.hero h1 span{color:#e81072}
+.cap--a{font:600 22px/1.5 Roboto,sans-serif;color:#4a4848}
+.cap--b{font:500 24px/1.2 Roboto,sans-serif;color:#4a4848}
+.cap--c{font:600 24px/1.5 Montserrat,sans-serif;color:#54595f;max-width:520px}
 @media(max-width:768px){
-  .hero h1{font-size:21px;line-height:1.28;max-width:340px}
-  .grid4:not(.grid4--ami){max-width:300px;gap:18px}
-  .depo .lista{max-width:290px}
+  .hero{padding:24px 0 24px}
+  .hero .wrap{padding:0 10px}
+  .hero h1{font-size:26px;line-height:39px;max-width:none}
+  .hero img{max-width:none}
+  .cap--a{font-size:22px;line-height:33px;padding:24px 10px}
+  .cap--b{font-size:24px}
+  .cap--c{font-size:24px;line-height:36px;padding:24px 20px}
+  .grid4:not(.grid4--ami){max-width:none}
+  .depo .lista{max-width:315px;margin:0 auto}
 }
 
 /* Popup do Básico (igual ao WordPress) */
@@ -167,7 +175,7 @@ footer{text-align:center;color:#7a7a7a;font:400 13px/1.5 Roboto,sans-serif;paddi
 
 <section class="hero creme">
   <div class="wrap">
-    <h1>Aprenda a criar bonecas lindas e conheça o método que vai te levar a <span>faturar de 3&nbsp;a&nbsp;4&nbsp;mil reais todo&nbsp;mês</span></h1>
+    <h1>Aprenda a criar bonecas lindas e conheça o método que vai te levar a <span>faturar de 3 a 4 mil reais todo mês</span></h1>
     <img src="/img/hero.webp" alt="Curso Bonecas de Pano da Mariana" width="1024" height="827" fetchpriority="high">
   </div>
 </section>
