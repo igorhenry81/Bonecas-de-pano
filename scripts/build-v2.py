@@ -1,4 +1,4 @@
-# Gera v2/index.html (página BR no modelo da v2 LATAM). Rode: python3 v2/build.py
+# Gera v2/index.html (página BR no modelo da v2 LATAM). Rode: python3 scripts/build-v2.py
 import os
 
 I = {
@@ -250,7 +250,7 @@ document.querySelectorAll('.rail-stage').forEach(function(st){{
 </html>
 '''
 
-base = os.path.dirname(os.path.abspath(__file__))
+base = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'public', 'v2')
 open(os.path.join(base, 'index.html'), 'w', encoding='utf-8').write(html)
 # A página principal (/) agora é a cópia do WordPress, feita à parte em /index.html
 print('ok', len(html))
