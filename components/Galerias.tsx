@@ -34,7 +34,7 @@ export default function Galerias() {
       <p className="cap cap--a wrap">Acesso vitalício a mais de 70 videoaulas completas e detalhadas.</p>
       <Grade fotos={bonecas} />
 
-      <h4 className="cap cap--b">roupinhas e sapatinhos…</h4>
+      <p className="cap cap--b">roupinhas e sapatinhos…</p>
       <Grade fotos={roupas} />
 
       <p className="cap cap--c">

@@ -15,15 +15,17 @@ export default function Home() {
   return (
     <>
       <TopBar />
-      <Hero />
-      <Galerias />
-      <VoceVaiLevar />
-      <Certificado />
-      <Professora />
-      <Depoimentos />
-      <Planos />
-      <Garantia />
-      <Faq />
+      <main>
+        <Hero />
+        <Galerias />
+        <VoceVaiLevar />
+        <Certificado />
+        <Professora />
+        <Depoimentos />
+        <Planos />
+        <Garantia />
+        <Faq />
+      </main>
       <footer>Copyright © 2026 – Todos os direitos reservados.</footer>
       <PopupBasico />
     </>
